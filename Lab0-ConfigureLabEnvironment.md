@@ -6,7 +6,8 @@ In this lab, you will configure and validate the environment that will be used t
 
 ### 🎯 Goal
 
-TBC
+- Validate all required tooling is installed on your machine.
+- Validate access to the required Power Platform and Azure environments.
 
 ### ✅ Prerequisites
 
