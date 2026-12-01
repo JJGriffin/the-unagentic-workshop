@@ -139,10 +139,10 @@ a365 setup permissions -h
 | `copilotstudio` | Copilot Studio agents, so they can be invoked by this agent |
 | `custom` | Any additional Microsoft Graph or custom API permissions |
 
-4. Run the following command to request the MCP permissions for your blueprint:
+4. Run the following command to request the MCP permissions for your blueprint, ensuring that you replace `<your-initials>` with your own initials.
 
 ```bash
-a365 setup permissions mcp
+a365 setup permissions mcp --agent-name "upnatom-procurement-intake-<your-initials>"
 ```
 
 5. Review the output carefully. The result will depend on the role that has been assigned to your lab account:
@@ -170,7 +170,7 @@ a365 setup permissions mcp
 The Procurement Intake Agent now has an identity. It does not yet have anybody who is accountable for it.
 
 1. Open a new browser tab and navigate to the Microsoft Entra admin center at [https://entra.microsoft.com/](https://entra.microsoft.com/). You should already be signed in with your lab credentials from the earlier labs.
-2. In the left navigation, expand **Entra ID** and select **Agent ID**.
+2. In the left navigation, expand **Entra ID** and select **Agents**.
 3. Review the overview page, taking note of the total number of agent identities and blueprints in the tenant.
 4. Select **Agent blueprints**.
 5. Search for and open the blueprint you created in the previous exercises, e.g. `upnatom-procurement-intake-jjg`.

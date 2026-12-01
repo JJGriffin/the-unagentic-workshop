@@ -70,7 +70,7 @@ Microsoft Purview includes hundreds of built-in sensitive information types (SIT
 Up-n-Atom employee IDs always follow the same format: the letters `UNA`, a hyphen and six digits, e.g. `UNA-004217`.
 
 1. In the Microsoft Purview portal, select **Solutions** -> **Information Protection**.
-2. In the left navigation, select **Classifiers** -> **Sensitive info types**.
+2. In the left navigation, select **Classifiers** -> **Sensitive info types (classic)**.
 3. Select **Create sensitive info type**.
 4. Enter the following values and then click **Next**:
 
