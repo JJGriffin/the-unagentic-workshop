@@ -83,11 +83,10 @@ Approximately 30-60 minutes
 
 1. You should have the **Up-n-Atom Up-n-Atom Burger Employee Policy Agent** solution open from the previous exercise. If not, navigate to **Solutions** in the left navigation and open it.
 2. Select **Add existing** -> **Agent** -> **Agent**.
-3. Locate the component category used for Copilot Studio agents in the workshop environment.
-4. Select the **Up-n-Atom Burger Employee Policy Agent** and then **Add**.
-5. Wait for the agent to be added to the solution.
-6. Select **Add required objects** for the agent component.
-7. Review the components proposed by Dataverse before adding them. These might include:
+3. Select the **Up-n-Atom Burger Employee Policy Agent** and then **Add**.
+4. Wait for the agent to be added to the solution.
+5. Select **Add required objects** for the agent component.
+6. Review the components proposed by Dataverse before adding them. These might include:
   - Topics
   - Bot components
   - Agent flows
@@ -99,7 +98,7 @@ Approximately 30-60 minutes
   - Security roles
   - Other dependent components
 
-8. Add the required objects to the solution.
+7. Add the required objects to the solution.
 
 > [!WARNING]
 > Do not assume that Add required objects detects every operational dependency. External resources, data permissions, SharePoint sites, credentials and environment configuration might still require separate preparation.
