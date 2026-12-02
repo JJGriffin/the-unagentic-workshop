@@ -188,7 +188,7 @@ Up-n-Atom also needs a pro-code pipeline that can:
 
 You will create a single Azure DevOps pipeline to handle the deployment from the **sandbox** environment to **development**
 
-1. Navigate to [Azure DevOps](https://dev.azure.com/) and open the **Labs** project.
+1. Navigate to [Azure DevOps](https://aex.dev.azure.com/) and open the **Labs** project.
 2. Click on **Repos**.
 3. On the Lab repo, click on **Clone** and then select **Clone in VS Code**.
 4. If prompted with a **This site is trying to open Visual Studio Code** dialog, click on **Open**.
