@@ -167,10 +167,6 @@ Up-n-Atom will initially use Power Platform Pipelines to provide a low-code depl
 8. On the **Summary** page, review the deployment details, including the AI generated deployment notes, and then click on **Deploy**.
 9. The deployment may take several minutes to complete. Monitor the progress and wait until the deployment completes successfully.
 10. Once the deployment is complete, navigate to the **development** environment and verify that the solution is available and functioning correctly in the development environment. You may (optionally) open the agent and test it further.
-
-> [!IMPORTANT]
-> Once you have finished testing and are satisifed the deployment has completed successfully, **delete** the solution from the **development** environment. This will ensure you have no issues when completing the next exercise.
-
 11. Leave the current browser window open if you plan to continue to the next exercise.
 
 ## ✍️ Exercise 7: Setup Azure DevOps environment
