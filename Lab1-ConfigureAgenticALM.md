@@ -20,7 +20,7 @@ In this lab, you will setup source control integration in Azure DevOps for a Cop
 
 In Lab 0, you adopted the role as an AI Platform Engineer at Up-n-Atom Burger Inc and reviewed its emerging agent estate.
 
-The **Employee Policy Agent** already exists in the Up-n-Atom Burger Inc Development environment. It was created as a prototype in Microsoft Copilot Studio and currently resides in a default Dataverse solution.
+The **Up-n-Atom Burger Employee Policy Agent** already exists in the Up-n-Atom Burger Inc Development environment. It was created as a prototype in Microsoft Copilot Studio and currently resides in a default Dataverse solution.
 
 Human Resources now wants to release the agent to a Test environment and, following successful validation, make it available in Production.
 
@@ -35,7 +35,7 @@ Approximately 30-60 minutes
 1. You should have the signed in browser session open from Lab 0; if not, open a new InPrivate browser session and sign in using your lab credentials.
 2. In a new browser tab, open Microsoft Copilot Studio by navigating to [https://copilotstudio.microsoft.com/](https://copilotstudio.microsoft.com/). 
 3. Use the environment selector to select the **Sandbox** environment.
-4. Open the **Employee Policy Agent**.
+4. Open the **Up-n-Atom Burger Employee Policy Agent**.
 5. Confirm that the agent opens successfully. Do **not** make any changes.
 6. Review the following aspects of the agent configuration:
   - Agent name and description
@@ -72,7 +72,7 @@ Approximately 30-60 minutes
 
 | Field | Value |
 |---|---|
-| Display name | Up-n-Atom Employee Policy Agent - <Your Initials> e.g. `Up-n-Atom Employee Policy Agent - JJG` |
+| Display name | Up-n-Atom Up-n-Atom Burger Employee Policy Agent - <Your Initials> e.g. `Up-n-Atom Up-n-Atom Burger Employee Policy Agent - JJG` |
 | Name | UpnAtomEmployeePolicyAgent<Your Initials> e.g. `UpnAtomEmployeePolicyAgentJJG` |
 | Publisher | Up-n-Atom AI Platform - <Your Initials> e.g. `Up-n-Atom AI Platform - JJG` |
 | Version | 1.0.0.0 |
@@ -81,10 +81,10 @@ Approximately 30-60 minutes
 
 ## ✍️ Exercise 3: Add the pre-existing agent
 
-1. You should have the **Up-n-Atom Employee Policy Agent** solution open from the previous exercise. If not, navigate to **Solutions** in the left navigation and open it.
+1. You should have the **Up-n-Atom Up-n-Atom Burger Employee Policy Agent** solution open from the previous exercise. If not, navigate to **Solutions** in the left navigation and open it.
 2. Select **Add existing** -> **Agent** -> **Agent**.
 3. Locate the component category used for Copilot Studio agents in the workshop environment.
-4. Select the **Employee Policy Agent** and then **Add**.
+4. Select the **Up-n-Atom Burger Employee Policy Agent** and then **Add**.
 5. Wait for the agent to be added to the solution.
 6. Select **Add required objects** for the agent component.
 7. Review the components proposed by Dataverse before adding them. These might include:
@@ -106,7 +106,7 @@ Approximately 30-60 minutes
 
 ## ✍️ Exercise 4: Externalise environment-specific configuration
 
-The Employee Policy Agent uses approved HR knowledge.
+The Up-n-Atom Burger Employee Policy Agent uses approved HR knowledge.
 
 The Development, Test and Production environments must not rely on the same development resources by accident.
 
@@ -126,7 +126,7 @@ Inspect the agent and it's associated components for hard-coded environment-spec
 > [!IMPORTANT]
 > For the purposes of this exercise, we will just simply create a single environment variable for the HR policy knowledge location. Do **NOT** make any changes to the agent itself.
 
-1. You should still be in the **Up-n-Atom Employee Policy Agent** solution from the previous exercises; if not, navigate there now.
+1. You should still be in the **Up-n-Atom Up-n-Atom Burger Employee Policy Agent** solution from the previous exercises; if not, navigate there now.
 2. Select **New** -> **More** ->**Environment variable**.
 3. Create the variable using the following values and then click on **Save**:
 
@@ -152,7 +152,7 @@ Inspect the agent and it's associated components for hard-coded environment-spec
 Up-n-Atom will initially use Power Platform Pipelines to provide a low-code deployment experience.
 
 1. You should have the **Solutions** page open from the previous exercise; if not, navigate there now.
-2. Select the **Up-n-Atom Employee Policy Agent** solution you created in the previous exercises and then select **Deploy**.
+2. Select the **Up-n-Atom Up-n-Atom Burger Employee Policy Agent** solution you created in the previous exercises and then select **Deploy**.
 3. Click on **Create new pipeline**.
 4. Enter the pipeline details as indicated below and then click on **Save**:
 
