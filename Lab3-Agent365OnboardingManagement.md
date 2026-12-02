@@ -56,7 +56,7 @@ a365 -h
 
 | Command | Purpose |
 |---|---|
-| `a365 setup` | Creates the agent blueprint and configures its permissions |
+| `a365 setup blueprint` | Creates the agent blueprint and configures its permissions |
 | `a365 develop` | Manages the tools, such as MCP servers, that the agent can use |
 | `a365 deploy` | Deploys the agent application code to Azure |
 | `a365 publish` | Builds the package used to publish the agent via the admin center |
